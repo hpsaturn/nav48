@@ -48,10 +48,6 @@ With this hardware and software, my team won around 8 trophies and two champions
 
 ![Nav48 Photos Awards](images/photos_collage.jpg)
 
-## Credits
-
-- Alberto Solano: First pilot and sponsor to make the original idea of try to implement this software and hardare
-- Alejandro Pilonieta: Pilot and sponsor of this project
 ## Building Nav48 with HPTOOLS (Linux/BSD/macOS)
 
 The 2005 project was built with `Debug4x` on Windows. The same pipeline can be
@@ -145,3 +141,10 @@ The order matters: `_head` (ROMPART 200 header) comes first, the RPL modules in
 `make verify` reports 23 differing bytes out of 5976; all of them are the ROM
 entry addresses mentioned above (and `SEMI`, whose address in the public entry
 database differs by two nibbles from the one used in 2005).
+
+## Credits
+
+- Alberto Solano: First pilot and sponsor to make the original idea of try to implement this software and hardare
+- Alejandro Pilonieta: Pilot and sponsor of this project
+
+
