@@ -1,7 +1,7 @@
 RPL 
 (  C:\Archivos de programa\Hewlett-Packard\Debug4x\Examples\Rally\nav.s, part of the saturn.HPP project, created by <Hpsaturn> on 15/05/2005  )
 
-INCLUDE NAV48.H
+INCLUDE nav48.h
 INCLUDE Def.h	
 
 ( NAV )
@@ -46,7 +46,7 @@ xNAME NAV
  INCLUDE InitData.h
  INCLUDE Vars.h
  INCLUDE SysInit.h	( FLAGS )
- INCLUDE GUI.h		( Draw )
+ INCLUDE GUI.H		( Draw )
 
  ( Main )
  ERRSET
@@ -166,7 +166,7 @@ xNAME NAV
 *********************************
 * TECLADO	 		*
 *********************************
-  INCLUDE Key.h
+  INCLUDE KEY.H
   
   Running
   UNTIL

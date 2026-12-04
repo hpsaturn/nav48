@@ -1,0 +1,18 @@
+# Build tree and library
+work/
+Nav48.48g
+
+# Generated from tables/entries48g.a by sasm
+tables/entries48g.o
+tables/entries48g.l
+
+# HPTOOLS intermediates, in case the tools are run by hand inside src/.
+# src/*.a is deliberately not ignored: the five fragments whose sources are
+# lost (_head _table _message _config _end) are kept as compiled sources.
+src/*.l
+src/*.ex
+src/main.a
+
+# Debug4x by-products (assembly tests of the entry point menu)
+src/NAV48_A48.*
+src/NAV48_A482.*
