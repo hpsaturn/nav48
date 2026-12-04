@@ -1,7 +1,7 @@
 RPL 
 ( C:\Archivos de programa\Hewlett-Packard\Debug4x\Examples\Rally\2FNT1.s, part of the saturn.HPP project, created by <Hpsaturn> on 15/05/2005 )
 
-INCLUDE prueba.h
+INCLUDE nav48.h
 
 ( 2FNT1 )
 NULLNAME 2FNT1

@@ -1,7 +1,7 @@
 RPL 
 (  C:\Archivos de programa\Hewlett-Packard\Debug4x\Examples\Rally\ViewTrm.s, part of the saturn.HPP project, created by <Hpsaturn> on 15/05/2005  )
 
-INCLUDE prueba.h
+INCLUDE nav48.h
 DEFINE 	2STR		editdecomp$w
 DEFINE 	2SINPUT		7PUTLAM
 

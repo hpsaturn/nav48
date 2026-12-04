@@ -1,7 +1,7 @@
 RPL 
 ( C:\Archivos de programa\Hewlett-Packard\Debug4x\Examples\Rally\MsgBox.s, part of the saturn.HPP project, created by <Hpsaturn> on 15/05/2005 )
 
-INCLUDE prueba.h
+INCLUDE nav48.h
 DEFINE GAlarm 	ROMPTR 0B0 85
 DEFINE GBox  	ROMPTR 0B3 5C
 
